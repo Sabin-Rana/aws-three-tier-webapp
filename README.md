@@ -1,25 +1,25 @@
-# AWS 3-Tier Architecture Project
+# AWS 3-Tier Architecture - Complete Deployment & Validation
 
 ## Architecture Diagram
 ![AWS 3-Tier Architecture](https://github.com/Sabin-Rana/aws-3tier-architecture/blob/main/Architecture_Diagram/AWS%20_3-Tier_Architecture.png)
 
 ## Overview
-This project demonstrates the implementation of a highly available, scalable, and secure 3-tier architecture on Amazon Web Services (AWS). The architecture consists of a presentation tier (web servers), application tier (app servers), and database tier, all deployed across multiple Availability Zones for high availability and fault tolerance.
+This project demonstrates complete deployment and validation of a 3-tier architecture on AWS. The implementation includes presentation tier (web servers), application tier (app servers), and database tier deployed across multiple Availability Zones, with comprehensive testing and documentation.
 
 ## Architecture Components
-- **Presentation Tier**: NGINX web servers serving React frontend application
-- **Application Tier**: Node.js application servers handling business logic
-- **Database Tier**: Amazon RDS Aurora MySQL with Multi-AZ deployment
-- **Infrastructure**: VPC with public/private subnets, Load Balancers, Auto Scaling Groups
-- **Security**: IAM roles, Security Groups, and Session Manager for secure access
+- **Presentation Tier**: NGINX web servers with React frontend
+- **Application Tier**: Node.js application servers
+- **Database Tier**: Amazon RDS Aurora MySQL with Multi-AZ configuration
+- **Infrastructure**: VPC with public/private subnets, Load Balancers, Auto Scaling
+- **Security**: IAM roles, Security Groups, Session Manager access
 
-## Features
-- **High Availability**: Multi-AZ deployment across two Availability Zones
-- **Auto Scaling**: Dynamic scaling based on CPU utilization
-- **Load Balancing**: External and Internal Application Load Balancers
-- **Security**: No direct SSH access, using AWS Systems Manager Session Manager
-- **Monitoring**: SNS notifications
-- **VPC Flow Logs**: Network traffic monitoring and logging
+## Implementation Features
+- **Multi-AZ Deployment**: Architecture across two Availability Zones
+- **Auto Scaling Configuration**: Dynamic scaling based on CPU utilization
+- **Load Balancing Setup**: External and Internal Application Load Balancers
+- **Secure Access**: AWS Systems Manager Session Manager for instance access
+- **Monitoring Setup**: SNS notifications for scaling events
+- **Network Monitoring**: VPC Flow Logs for traffic analysis
 
 ## Prerequisites
 - AWS Account with appropriate permissions
@@ -926,6 +926,6 @@ This project was developed with reference to AWS official documentation and samp
 * [AWS Architecture Center](https://aws.amazon.com/architecture/)  
 
 # Project Status
-* **Architecture Validation:** Multi-AZ 3-Tier Implementation Verified  
-* **Security Review:** Completed  
-* **Documentation:** Comprehensive Implementation Guide  
+* **Architecture Deployment:** Multi-AZ 3-Tier Implementation Completed
+* **Security Configuration:** Implemented and Tested
+* **Documentation:** Comprehensive Deployment Guide 
